@@ -1,0 +1,121 @@
+/* =========================================================
+   rab-table.css
+   Penyesuaian khusus untuk tabel RAB & tabel donatur
+   ========================================================= */
+
+#rabBody td:first-child{
+  font-weight:600;
+  min-width:220px;
+}
+#rabBody .rab-sub{
+  font-weight:400;
+}
+
+/* Kolom volume & jumlah selalu rapi kanan, lebar terbatas agar tabel tidak "loncat" */
+.table-card table th.num,
+.table-card table td.num{
+  width:1%;
+  white-space:nowrap;
+}
+
+/* Baris "Dana Tak Terduga" ditandai halus agar terlihat sebagai pos cadangan */
+#rabBody tr:last-child td{
+  font-style:italic;
+  color:var(--tinta-soft, #8a8378);
+}
+
+/* Tabel donatur: highlight baris yang baru ditambahkan lewat JS */
+#donaturBody tr.baru{
+  animation:masukDonatur 0.6s ease;
+}
+@keyframes masukDonatur{
+  from{ background:rgba(184,134,46,0.35); }
+  to{ background:transparent; }
+}
+#donaturBody td:nth-child(1){
+  font-family:var(--font-mono, monospace);
+  font-size:0.82rem;
+  color:var(--tinta-soft, #8a8378);
+  white-space:nowrap;
+}
+#donaturBody tr:empty,
+#donaturBody:empty::after{
+  content:"Belum ada data donasi yang tercatat.";
+  display:block;
+  padding:16px 18px;
+  color:var(--tinta-soft, #8a8378);
+  font-size:0.88rem;
+}
+
+/* =========================================================
+   MOBILE: tabel diubah jadi kartu bertumpuk, bukan tabel mini
+   yang harus discroll — supaya tulisan tidak kekecilan.
+   ========================================================= */
+@media (max-width: 640px){
+  .table-card table,
+  .table-card thead,
+  .table-card tbody,
+  .table-card tfoot,
+  .table-card tr,
+  .table-card th,
+  .table-card td{
+    display:block;
+    width:auto;
+  }
+  .table-card thead{ display:none; }
+
+  .table-card tbody tr{
+    padding:16px 18px;
+    border-bottom:1px solid var(--garis, rgba(43,36,32,0.12));
+  }
+  .table-card tbody tr:nth-child(even){ background:rgba(184,134,46,0.045); }
+
+  .table-card td{
+    padding:3px 0;
+    white-space:normal;
+    text-align:left !important;
+  }
+  .table-card td.num{ font-size:0.95rem; }
+
+  /* label kecil di atas tiap nilai, kecuali kolom nama/uraian */
+  .table-card td[data-label]::before{
+    content:attr(data-label);
+    display:block;
+    font-family:var(--font-mono, monospace);
+    font-size:0.66rem;
+    text-transform:uppercase;
+    letter-spacing:0.07em;
+    color:var(--tinta-soft, #8a8378);
+    margin-top:8px;
+  }
+
+  .table-card tfoot tr{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:14px 18px;
+    gap:12px;
+  }
+  .table-card tfoot td:first-child{
+    padding:0;
+    flex:1 1 auto;
+    min-width:0;
+  }
+  .table-card tfoot td.num{
+    padding:0;
+    flex:0 0 auto;
+    white-space:nowrap;
+  }
+  .table-card tfoot td.num:empty{ display:none; }
+}
+
+/* =========================================================
+   Mode cetak (siapa tahu proposal ini di-print jadi PDF)
+   ========================================================= */
+@media print{
+  .topnav, .hero-cta, .copy-btn, .lightbox, .nav-toggle{ display:none !important; }
+  body{ background:#fff; }
+  section{ padding:24px 0; }
+  .table-card{ box-shadow:none; border:1px solid #ccc; }
+}

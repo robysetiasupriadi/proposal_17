@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal Penggalangan Dana — HUT RI ke-81</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="rab-table.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="topnav">
+  <div class="brand">17<span>AGUSTUSAN</span></div>
+  <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+  <div class="topnav-links" id="navLinks">
+    <a href="#latar">Latar Belakang</a>
+    <a href="#panitia">Panitia</a>
+    <a href="#anggaran">Anggaran</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#donasi">Donasi</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <p class="eyebrow hero-eyebrow">Proposal Penggalangan Dana</p>
+  <h1>Rayakan <em>Kemerdekaan</em><br>Ke-81 Bersama Warga</h1>
+  <p class="hero-sub">Merangkai kembali semangat gotong royong RT/RW kita lewat lomba, panggung hiburan, dan malam kebersamaan — dan itu butuh dukungan Bapak/Ibu semua.</p>
+
+  <div class="hero-meta">
+    <div><div class="label">Tanggal</div><div class="value">16–17 Agt & 5–6 Sep 2026</div></div>
+    <div><div class="label">Lokasi</div><div class="value">Gunung Batu Bale Endah, RW 13</div></div>
+    <div><div class="label">Target Dana</div><div class="value">Rp 19.500.000</div></div>
+    <div><div class="label">Panitia</div><div class="value">HUT RI Ke-81</div></div>
+  </div>
+
+  <div class="rek-card hero-rek">
+    <div class="rek-info">
+      <div class="lbl">Transfer ke Rekening (SeaBank)</div>
+      <div class="no" id="heroRekNomor">901179466975</div>
+      <div class="an">a.n. Khirani Damayanti (Bendahara Panitia)</div>
+    </div>
+    <button class="copy-btn" id="heroCopyBtn" onclick="
+      navigator.clipboard.writeText(document.getElementById('heroRekNomor').textContent.trim());
+      this.textContent='Tersalin!';
+      this.classList.add('copied');
+      setTimeout(()=>{ this.textContent='Salin Nomor'; this.classList.remove('copied'); }, 1800);
+    ">Salin Nomor</button>
+  <div class="hero-contact">
+    <div class="hero-contact-lbl">Narahubung Sponsorship</div>
+    <div class="hero-contact-list">
+      <div class="hero-contact-item">
+        <span class="nm">Roby Setia Supriadi</span>
+        <span class="role">Wakil Ketua Panitia</span>
+        <a class="num" href="https://wa.me/62895631953939">0895‑6319‑53939</a>
+      </div>
+      <div class="hero-contact-item">
+        <span class="nm">Khirani Damayanti</span>
+        <span class="role">Bendahara</span>
+        <a class="num" href="https://wa.me/6283128957702">0831‑2895‑7702</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ LATAR BELAKANG ============ -->
+<section id="latar" class="bg-photo bg-photo-1">
+  <div class="wrap narrow reveal">
+    <div class="sec-head">
+      <p class="eyebrow">A · Latar Belakang</p>
+      <h2>Kenapa kegiatan ini penting</h2>
+    </div>
+    <p class="lead">Kemerdekaan Republik Indonesia adalah anugerah dan hasil perjuangan para pahlawan yang patut disyukuri setiap tahunnya. Menyambut HUT Kemerdekaan RI ke-81 pada 17 Agustus 2026, warga RT 01–04 / RW 13 ingin menghadirkan rangkaian kegiatan perayaan sebagai wujud syukur, penguatan semangat kebangsaan, dan ajang mempererat silaturahmi antarwarga.</p>
+    <p class="lead">Agar acara berjalan meriah dan berkesan, dibutuhkan dukungan dana bersama. Proposal ini kami susun untuk mengajak Bapak/Ibu warga, pengurus RT/RW, dan pihak-pihak terkait turut berpartisipasi.</p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="lbl">Dasar Kegiatan</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Pancasila</li>
+          <li>Undang-Undang Dasar Negara Republik Indonesia Tahun 1945</li>
+          <li>Semangat memperingati Hari Ulang Tahun Kemerdekaan Republik Indonesia ke-81</li>
+          <li>Hasil musyawarah panitia penyelenggara</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="lbl">Tujuan</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Menumbuhkan rasa nasionalisme dan cinta tanah air</li>
+          <li>Mempererat tali silaturahmi antarwarga</li>
+          <li>Meningkatkan semangat persatuan dan gotong royong</li>
+          <li>Mengembangkan kreativitas, sportivitas, dan kebersamaan</li>
+          <li>Memberikan hiburan yang positif bagi masyarakat</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="lbl">Manfaat</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Memperkuat hubungan sosial antarwarga</li>
+          <li>Menumbuhkan kepedulian terhadap lingkungan sekitar</li>
+          <li>Menjadi wadah pengembangan bakat masyarakat</li>
+          <li>Menumbuhkan semangat kebangsaan kepada generasi muda</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ PANITIA ============ -->
+<section id="panitia" class="bg-photo bg-photo-2">
+  <div class="wrap reveal">
+    <div class="sec-head">
+      <p class="eyebrow">B · Susunan Kepanitiaan</p>
+      <h2>Siapa yang menggerakkan acara ini</h2>
+    </div>
+    <div class="panitia-grid">
+      <div class="panitia-card"><div class="avatar">PL</div><div class="jbt">Pelindung</div><div class="nm">Andrew Zaenudin</div></div>
+      <div class="panitia-card"><div class="avatar">PN</div><div class="jbt">Penasihat</div><div class="nm">H. E Suharna</div></div>
+      <div class="panitia-card"><div class="avatar">KP</div><div class="jbt">Ketua Karang Taruna / Ketua Panitia</div><div class="nm">Raditya Prayuda</div></div>
+      <div class="panitia-card"><div class="avatar">WK</div><div class="jbt">Wakil Ketua Panitia</div><div class="nm">Roby Setia Supriadi</div></div>
+      <div class="panitia-card"><div class="avatar">SK</div><div class="jbt">Sekretaris</div><div class="nm">Lati Wirma</div></div>
+      <div class="panitia-card"><div class="avatar">BD</div><div class="jbt">Bendahara</div><div class="nm">Khirani Damayanti</div></div>
+      <div class="panitia-card"><div class="avatar">HK</div><div class="jbt">Seksi Humas & Kemitraan</div><div class="nm">Adi Rissky</div><div class="sub">089519826117</div></div>
+      <div class="panitia-card"><div class="avatar">AP</div><div class="jbt">Seksi Acara & Perlombaan</div><div class="nm">Bimbim</div></div>
+      <div class="panitia-card"><div class="avatar">PS</div><div class="jbt">Seksi Perlengkapan & Sarana</div><div class="nm">Iki H</div></div>
+      <div class="panitia-card"><div class="avatar">KS</div><div class="jbt">Seksi Komsumsi</div><div class="nm">Nabilla Shafa Rosdiana</div></div>
+      <div class="panitia-card"><div class="avatar">DP</div><div class="jbt">Seksi Dokumentasi & Publikasi</div><div class="nm">Alehandro Saputra</div></div>
+      <div class="panitia-card"><div class="avatar">KK</div><div class="jbt">Seksi Keamanan & Ketertiban</div><div class="nm">Rifqi Rivaldi</div></div>
+    </div>
+
+    <!-- ============ JADWAL / TIMELINE ============ -->
+    <div class="sec-head" style="margin-top:3.5rem;">
+      <p class="eyebrow">C · Rencana Jadwal</p>
+      <h2>Susunan acara 16–17 Agustus</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item"><div class="t-time">16 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Pawai Obor</div><div class="t-pj">PJ: Seksi Acara & Perlombaan</div></div></div>
+
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Balap Karung</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Senam Wajah</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Memakan Kerupuk</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Tarik Tambang</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Pukul Air</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Injak Balon (Mata Tertutup)</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Berjalan di atas Kardus</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Ambil Air di dalam Gelas</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Memasukkan Sedotan Memakai Mulut</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Marathon</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Sepak Bola (Opsional)</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Panjat Pinang</div><div class="t-pj">Lomba anak-anak & remaja</div></div></div>
+
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Tarik Tambang</div><div class="t-pj">Ibu-ibu / Bapak-bapak</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Joget Menjatuhkan Bola</div><div class="t-pj">Ibu-ibu / Bapak-bapak</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Meniup Gelas</div><div class="t-pj">Ibu-ibu / Bapak-bapak</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Estafet Tepung</div><div class="t-pj">Ibu-ibu / Bapak-bapak</div></div></div>
+      <div class="t-item"><div class="t-time">17 Agu</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Estafet Terong</div><div class="t-pj">Ibu-ibu / Bapak-bapak</div></div></div>
+
+      <div class="t-item"><div class="t-time">5 Sep</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Gladi Bersih</div><div class="t-pj">Acara Puncak</div></div></div>
+      <div class="t-item"><div class="t-time">5 Sep</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Pengumuman & Penyerahan Hadiah</div><div class="t-pj">Acara Puncak</div></div></div>
+      <div class="t-item"><div class="t-time">5 Sep</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Hiburan & Tarian Anak-Anak</div><div class="t-pj">Acara Puncak</div></div></div>
+      <div class="t-item"><div class="t-time">6 Sep</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Pengajian & Tausiyah</div><div class="t-pj">Acara Puncak</div></div></div>
+      <div class="t-item"><div class="t-time">6 Sep</div><div class="t-dot"></div><div class="t-body"><div class="t-title">Penutupan</div><div class="t-pj">Acara Puncak</div></div></div>
+    </div>
+
+    <p style="margin-top:1.2rem;font-size:0.85rem;color:var(--tinta-soft,#8a8378);">
+      <strong>Tempat:</strong> Gunung Batu Bale Endah RW 13 — Kp. Sepen, Bale Endah, RT 003/RW 013.
+    </p>
+  </div>
+</section>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ ANGGARAN ============ -->
+<section id="anggaran" class="bg-photo bg-photo-1">
+  <div class="wrap narrow reveal">
+    <div class="sec-head">
+      <p class="eyebrow">D · Rencana Anggaran Biaya</p>
+      <h2>Ke mana dana ini akan dipakai</h2>
+    </div>
+
+    <div class="table-card">
+      <table>
+        <thead><tr><th>Uraian Kebutuhan</th><th class="num">Volume</th><th class="num">Jumlah (Rp)</th></tr></thead>
+        <tbody id="rabBody">
+          <tr>
+            <td>Pembuatan Spanduk dan Banner
+              <ul class="rab-sub">
+                <li>Spanduk ukuran besar (3x1 m)</li>
+                <li>Banner tambahan</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">500.000</td>
+          </tr>
+          <tr>
+            <td>Dekorasi dan Umbul-umbul
+              <ul class="rab-sub">
+                <li>Umbul-umbul (± 20 batang)</li>
+                <li>Dekorasi panggung/gerbang</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">1.000.000</td>
+          </tr>
+          <tr>
+            <td>Peralatan Lomba
+              <ul class="rab-sub">
+                <li>Alat lomba (karung, kelereng, balon, dll)</li>
+                <li>Perlengkapan tambahan (paku, bendera start, dll)</li>
+                <li>Sewa perlengkapan (meja, kursi, dll)</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">2.500.000</td>
+          </tr>
+          <tr>
+            <td>Hadiah Lomba
+              <ul class="rab-sub">
+                <li>Hadiah juara 1, 2, 3 (± 5 kategori lomba)</li>
+                <li>Sertifikat/piagam</li>
+                <li>Bingkisan hiburan</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">5.000.000</td>
+          </tr>
+          <tr>
+            <td>Sound System
+              <ul class="rab-sub">
+                <li>Sewa sound system + operator</li>
+                <li>Sewa genset/listrik tambahan</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">3.000.000</td>
+          </tr>
+          <tr>
+            <td>Konsumsi Panitia
+              <ul class="rab-sub">
+                <li>Makan berat panitia (± 30 orang x 2 hari)</li>
+                <li>Snack rapat persiapan</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">1.500.000</td>
+          </tr>
+          <tr>
+            <td>Konsumsi Peserta
+              <ul class="rab-sub">
+                <li>Snack dan air mineral (± 100 peserta)</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">1.000.000</td>
+          </tr>
+          <tr>
+            <td>Dokumentasi
+              <ul class="rab-sub">
+                <li>Fotografer/videografer</li>
+                <li>Cetak foto/album</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">500.000</td>
+          </tr>
+          <tr>
+            <td>Acara Pengajian
+              <ul class="rab-sub">
+                <li>Honor penceramah/ustadz</li>
+                <li>Konsumsi acara pengajian</li>
+                <li>Perlengkapan (tikar, sound tambahan, dll)</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">2.000.000</td>
+          </tr>
+          <tr>
+            <td>Keamanan dan Kebersihan
+              <ul class="rab-sub">
+                <li>Honor petugas keamanan</li>
+                <li>Kebersihan (sewa toilet, sampah, dll)</li>
+              </ul>
+            </td>
+            <td class="num" data-label="Volume">1 paket</td><td class="num" data-label="Jumlah (Rp)">1.000.000</td>
+          </tr>
+          <tr>
+            <td>Dana Tak Terduga</td>
+            <td class="num" data-label="Volume">–</td><td class="num" data-label="Jumlah (Rp)">1.500.000</td>
+          </tr>
+        </tbody>
+        <tfoot><tr><td>Total Rincian</td><td class="num"></td><td class="num" id="rabTotal">Rp 19.500.000</td></tr></tfoot>
+      </table>
+    </div>
+    <p style="margin-top:0.7rem;font-size:0.8rem;color:#b3261e;">
+      Catatan: Angka di atas merupakan estimasi dan dapat berubah sesuai kondisi pelaksanaan kegiatan.
+    </p>
+  </div>
+</section>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ GALERI DOKUMENTASI ============ -->
+<section id="galeri" class="bg-photo bg-photo-2">
+  <div class="wrap reveal">
+    <div class="sec-head">
+      <p class="eyebrow">F · Dokumentasi Kegiatan Tahun Lalu</p>
+      <h2>Keseruan tahun-tahun sebelumnya</h2>
+    </div>
+    <div class="gallery" id="galeriDok">
+    <div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="Pawai.jpeg" alt="Lomba tahun lalu"></div>
+  <div class="cap">Pawai Obor</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="tank.jpg" alt="Panggung hiburan"></div>
+  <div class="cap">Pembuatan TANK untuk UPACARA</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="3.jpeg" alt="Upacara bendera"></div>
+  <div class="cap">Setelah Acara Pengajian</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="10.jpeg" alt="Malam kebersamaan"></div>
+  <div class="cap">Panjat Pinang Anak-anak</div>
+</div>
+    </div>
+
+    <div class="sec-head" style="margin-top:3.2rem;">
+      <p class="eyebrow">G · Foto Kebersamaan Panitia RW 13</p>
+      <h2>Dokumentasi kenangan Tahun Lalu</h2>
+    </div>
+    <div class="gallery" id="galeriDok">
+    <div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="2.jpeg" alt="Lomba tahun lalu"></div>
+  <div class="cap">Kebersamaan dan Kenangan</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="foto-latar.jpg" alt="Panggung hiburan"></div>
+  <div class="cap">Kebersamaan Bersama RW</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="foto ibu-ibu.jpeg" alt="Upacara bendera"></div>
+  <div class="cap">Kebersamaan Bersama Warga</div>
+</div>
+
+<div class="polaroid">
+  <div class="tape"></div>
+  <div class="frame"><img src="foto bola ibu.jpg" alt="Malam kebersamaan"></div>
+  <div class="cap">Bermain Bola Bersama Warga</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ DONASI ============ -->
+<section id="donasi" class="bg-photo bg-photo-1">
+  <div class="wrap narrow reveal">
+    <div class="sec-head">
+      <p class="eyebrow">H · Sumber Dana & Penyaluran</p>
+      <h2>Cara ikut berpartisipasi</h2>
+      <p>Panitia membuka kesempatan kepada perusahaan, instansi, maupun pelaku usaha untuk turut berpartisipasi.</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="lbl">Sumber Dana</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Donatur</li>
+          <li>Sponsor Perusahaan</li>
+          <li>Instansi Pemerintah</li>
+          <li>Swadaya Masyarakat</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="lbl">Bentuk Partisipasi Sponsor</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Bantuan dana</li>
+          <li>Konsumsi peserta</li>
+          <li>Bantuan barang atau hadiah lomba</li>
+          <li>Peralatan kegiatan</li>
+          <li>Dukungan publikasi</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <div class="lbl">Keuntungan Sponsor</div>
+        <ul class="rab-sub" style="margin-top:8px;">
+          <li>Logo pada banner kegiatan</li>
+          <li>Logo pada backdrop panggung</li>
+          <li>Penyebutan nama sponsor selama acara</li>
+          <li>Pemasangan banner sponsor di lokasi acara</li>
+          <li>Publikasi pada media sosial panitia</li>
+          <li>Dokumentasi kegiatan untuk media publikasi perusahaan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bunting-wrap"><svg class="bunting" viewBox="0 0 1200 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+
+<!-- ============ PENUTUP ============ -->
+<section id="penutup" class="bg-photo bg-photo-2">
+  <div class="wrap narrow reveal">
+    <div class="sec-head">
+      <p class="eyebrow">I · Penutup</p>
+      <h2>Terima kasih atas dukungannya</h2>
+    </div>
+    <p class="lead">Demikian proposal permohonan bantuan dana ini kami sampaikan. Besar harapan kami agar Bapak/Ibu/Saudara berkenan memberikan dukungan demi terselenggaranya kegiatan Peringatan Hari Ulang Tahun Ke-81 Kemerdekaan Republik Indonesia Tahun 2026.</p>
+    <p class="lead">Atas perhatian, dukungan, dan partisipasi yang diberikan, kami mengucapkan terima kasih. Semoga segala bentuk bantuan yang diberikan menjadi amal kebaikan dan mendapatkan balasan yang berlipat ganda dari Tuhan Yang Maha Esa.</p>
+    <p class="lead" style="font-size:0.85rem;color:var(--tinta-soft,#8a8378);">Bandung, 2 Juli 2026</p>
+
+    <div class="sign-grid">
+      <div class="sign-box"><div class="sign-line">Raditya Prayuda</div><div class="role">Ketua Panitia / Karang Taruna</div></div>
+    </div>
+
+    <p style="margin-top:1.5rem;font-size:0.85rem;color:var(--tinta-soft,#8a8378);">
+      Menyetujui dan mengetahui: Ketua RT 01 (Roni Syah Roni) · Ketua RT 02 (Dede Suheli) ·
+      Ketua RT 03 (Ibu Ikah) · Ketua RT 04 (Ita Rosita) · Ketua RW 13 (Andrew Zaenudin)
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <strong>Panitia Acara HUT Kemerdekaan Republik Indonesia Ke-81</strong> — RT 01–04 / RW 13, Kelurahan Baleendah<br>
+  Dibuat dengan semangat gotong royong © 2026
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-box">
+    <div class="frame" id="lightboxFrame">📷</div>
+    <p id="lightboxCap">Ganti gambar ini dengan foto asli kegiatan Anda.</p>
+    <button class="lightbox-close" id="lightboxClose">Tutup</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
